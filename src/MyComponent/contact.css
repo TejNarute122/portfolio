@@ -1,0 +1,93 @@
+.contact {
+  background: 
+    linear-gradient(120deg, rgba(14,5,8,0.7) 9%, rgba(56, 5, 109, 0.655) 100%),
+    url('imgs/contact-bg.jpg') center/cover no-repeat;
+   
+  color: #fff;
+  height: 100vh;
+  display: flex;              /* Add */
+  align-items: center;        /* Add */
+  justify-content: center;    /* Add */
+}
+
+.contact-form {
+  max-width: 350px;
+  width: 90vw;
+  margin: 0;                  /* Update to remove auto auto */
+  padding: 24px;
+  border-radius: 10px;
+  background: transparent;
+  box-shadow: 0 1px 15px rgb(0, 255, 242);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  animation: fadeIn 1s 0.5s both, floatBounce 2.5s 1.5s infinite ease-in-out;
+}
+
+.contact-title {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 1.4rem;
+  color: #ffd700;
+}
+
+
+.contact-field {
+  margin-bottom: 4px;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-field label {
+  font-size: 1rem;
+  color: #00f7ff;
+ 
+}
+
+.contact-field input {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 8px;
+  margin-top: 4px;
+  border-radius: 4px;
+  border: 1.5px solid #00f2ff;
+  font-size: 1rem;
+  color: #02eeff;
+  background: transparent;
+}
+
+.contact-error {
+  color: red;
+  margin-bottom: 4px;
+}
+
+.contact-btn {
+  width: 100%;
+  padding: 10px;
+  border-radius: 4px;
+  background: transparent;
+  color: #00eeff;
+  border: none;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.contact-info p{
+    text-align: center;
+}
+
+.contact-field textarea{
+width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 8px;
+  margin-top: 4px;
+  border-radius: 4px;
+  border: 1.5px solid #00f2ff;
+  font-size: 1rem;
+  color: #02eeff;
+  background: transparent;
+}

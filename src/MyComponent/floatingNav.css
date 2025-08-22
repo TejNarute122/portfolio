@@ -1,0 +1,45 @@
+.floating-nav {
+  position: fixed;
+  top: 40%;
+  right: 10px;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 1000;
+}
+
+.nav-icon {
+  background-color:linear-gradient(120deg, rgba(14,5,8,0.7) 9%, rgba(56, 5, 109, 0.655) 100%);
+  color: #00eeff;
+  border: 1px solid #00eeff;
+  padding: 12px;
+  border-radius: 80px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+  position: relative;
+}
+
+.nav-icon:hover {
+  background-color: #00eeff;
+  color: black;
+}
+
+.nav-icon span {
+  display: none;
+  position: absolute;
+  right: 150%;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #00eeff;
+  color: black;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.nav-icon:hover span {
+  display: inline-block;
+}

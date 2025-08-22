@@ -1,0 +1,289 @@
+.admin-form {
+  max-width: 350px;
+  width: 90vw;
+  margin: 60px auto;
+  padding: 24px;
+  border-radius: 10px;
+  background: transparent;
+  box-shadow: 0 1px 10px rgb(0, 255, 242);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  animation: fadeIn 1s 0.5s both, floatBounce 2.5s 1.5s infinite ease-in-out; /* Add this line */
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(40px) scale(0.97);}
+  to   { opacity: 1; transform: translateY(0) scale(1);}
+}
+
+@keyframes floatBounce {
+  0%   { transform: translateY(0) scale(1);}
+  50%  { transform: translateY(-12px) scale(1.03);}
+  100% { transform: translateY(0) scale(1);}
+}
+body {
+  background: 
+    linear-gradient(120deg, rgba(14,5,8,0.7) 9%, rgba(56, 5, 109, 0.655) 100%),
+    url('imgs/admin-bg.jpg') center/cover no-repeat;
+    align-content: center;
+}
+
+.admin-title {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 1.4rem;
+   color: #ffd700;
+}
+
+.admin-field {
+  margin-bottom: 4px;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-field label {
+  font-size: 1rem;
+  color: #2ab0b5;
+}
+
+.admin-field input {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 8px;
+  margin-top: 4px;
+  border-radius: 4px;
+  border: 1px solid #206473;
+  font-size: 1rem;
+  color: #00aab6;
+  background: transparent;
+}
+
+.admin-error {
+  color: red;
+  margin-bottom: 4px;
+}
+
+.admin-btn {
+  width: 100%;
+  padding: 10px;
+  border-radius: 4px;
+  background: transparent;
+  color: #00eeff;
+  border: none;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+@media (max-width: 500px) {
+  .admin-form {
+    padding: 12px;
+  }
+  .admin-title {
+    font-size: 1.1rem;
+  }
+  .admin-btn {
+    font-size: 0.98rem;
+    padding: 8px;
+  }
+}                   
+/* Add to d:\Tejas\portfolio\src\MyComponent\admin.css */
+.admin-Panel {
+  max-width: 100%;
+  align-items: center;
+  width: 90vw;
+  margin: 60px auto;
+  padding: 24px;
+  border-radius: 10px;
+  background: transparent;
+  box-shadow: 0 1px 10px rgb(0, 255, 242);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  animation: fadeIn 2s 0.5s both, floatBounce 2.5s 1.5s infinite ease-in-out; /* Add this line */
+
+}
+.admin-cards-container {
+  display: flex;
+  flex-wrap: wrap;           /* Allow wrapping on small screens */
+  gap: 30px;
+  margin: auto auto 0 auto;
+  justify-content: center;
+  align-items: stretch;
+  width: 100%;               /* Full width of parent */
+  max-width: 100%;           /* Prevent overflow */
+   
+  border-radius: 20px;
+  
+  padding: 32px 0;
+  overflow-x: hidden;        /* Hide horizontal scroll */
+}
+
+.admin-card {
+  flex: 1 1 220px;           /* Grow, shrink, min width */
+  max-width: 300px;          /* Prevent cards from getting too wide */
+  min-width: 180px;          /* Minimum width for small screens */
+  min-height: 180px;
+  
+  border: 1px solid #00eeff;
+  border-radius: 12px;
+  padding: 24px 12px;
+  color: #00eeff;
+  font-weight: 500;
+  text-align: center;
+  box-shadow: 0 1px 16px rgba(0,255,242,0.18);
+  transition: transform 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  box-sizing: border-box;
+}
+
+/* Responsive: 2 cards per row on tablets, 1 per row on mobile */
+@media (max-width: 900px) {
+  .admin-cards-container {
+    gap: 16px;
+    padding: 24px 0;
+  }
+  .admin-card {
+    max-width: 45vw;
+    min-width: 140px;
+    font-size: 1rem;
+    padding: 18px 8px;
+  }
+}
+@media (max-width: 600px) {
+  .admin-cards-container {
+    gap: 10px;
+    padding: 12px 0;
+  }
+  .admin-card {
+    max-width: 90vw;
+    min-width: 100px;
+    font-size: 0.98rem;
+    padding: 12px 4px;
+  }
+}
+@keyframes floatBounce {
+  0%   { transform: translateY(0) scale(1);}
+  50%  { transform: translateY(-10px) scale(1.01);}
+  100% { transform: translateY(0) scale(1);}
+}
+.admin-card:hover {
+  transform: translateY(-6px) scale(1.04);
+}
+
+/*setting icon*/
+.settings-container {
+  position: absolute;
+  top: 24px;
+  right: 32px;
+  z-index: 10;
+}
+
+.settings-icon {
+  transition: transform 0.2s;
+}
+
+.settings-container:hover .settings-icon {
+  transform: rotate(30deg) scale(1.08);
+}
+
+.settings-menu {
+  position: absolute;
+  top: 36px;
+  right: 0;
+  background: linear-gradient(120deg, rgba(14,5,8,0.7) 9%, rgba(56, 5, 109, 0.655) 100%);
+  border: 1px solid #00eeff;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0,255,242,0.18);
+  padding: 8px 0;
+  min-width: 150px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  animation: fadeIn 0.3s;
+}
+
+.settings-menu-item {
+  background: transparent;
+  border: none;
+  color: #00eeff;
+  padding: 10px 18px;
+  text-align: left;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.15s;
+  border-radius: 4px;
+}
+
+.settings-menu-item:hover {
+  background: rgba(0,238,255,0.08);
+}
+
+.about{
+background: #00eeff;
+height: 100%;
+
+}
+/* Lock scroll when modal is open */
+body.modal-open {
+  overflow: hidden;
+}
+
+/* Modal full overlay */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6); /* Darken background */
+  backdrop-filter: blur(4px);           /* Optional blur */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* Modal box */
+.modal {
+  background-color: #121212;
+  color: rgb(0, 255, 251);
+  padding: 2rem;
+  border-radius: 8px;
+  width: 320px;
+  max-width: 90%;
+  box-shadow: 0 0 15px rgb(0, 255, 255);
+}
+
+/* Input fields inside modal */
+.modal input {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.75rem;
+  background: transparent;
+  border: 1px solid #00bcd4;
+  color: white;
+  border-radius: 4px;
+}
+
+/* Buttons */
+.modal button {
+  background-color: #00bbd4b1;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.modal button:hover {
+  background-color: #0097a7;
+}
+
+
